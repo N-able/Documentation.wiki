@@ -1,1 +1,1 @@
-Welcome to the Documentation wiki!
+Welcome to the N-Able N-Central Documentation wiki!
